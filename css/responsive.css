@@ -1,0 +1,68 @@
+@media only screen and (max-width:1024px) {
+    .new-card{
+        width: 140px;
+    }
+    .feature-card{
+        width: 22%;
+    }
+    .shop-card {
+        width: 140px;
+    }
+    .category-card{
+        width: 200px;
+    }
+}
+@media only screen and (max-width: 768px){
+    .navbar{
+        display: none;
+    }
+    .banner{
+        padding-left: 0px;
+        justify-content: center;
+    }
+    .banner-text{
+        text-align: center;
+    }
+    .founder{
+        padding: 20px;
+    }
+    .new{
+        flex-direction: column;
+        align-items: center;
+    }
+    .new-left{
+        width: 70%;
+    }
+    .new-right{
+        width: 70%;
+        margin-top: 20px;
+    }
+    .new-card{
+        width: 200px;
+    }
+    .newleft-child {
+        justify-content: center;
+    }
+    .shop {
+        padding: 0px 50px;
+    }
+    .design{
+        flex-direction: column;
+    }
+    .design-left {
+        width: 70%;
+    }
+    .design-right {
+        width: 70%;
+        margin-left: 0px;
+    }
+    .category{
+        padding: 0px 100px;
+    }
+    .category-card{
+        width: 180px;
+    }
+    footer{
+        padding: 80px 50px;
+    }
+}
